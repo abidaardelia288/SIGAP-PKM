@@ -1,0 +1,6 @@
+{
+  "name": "SIGAP - Sistem Interaktif Game Anti-Perundungan",
+  "description": "Game edukasi interaktif untuk meningkatkan bystander self-efficacy siswa Sekolah Dasar usia 9-12 tahun dalam menghadapi dan mencegah perundungan secara aman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

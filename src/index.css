@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Poppins", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --color-navy: #173D69;
+  --color-mint: #55C6B0;
+  --color-yellow: #FFD166;
+  --color-pink: #F3A6B8;
+  --color-canvas: #F5F8FC;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F5F8FC;
+    color: #173D69;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes sigap-float-slow {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0) rotate(4deg);
+  }
+}
+
+@keyframes sigap-float-alt {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(6px, -8px, 0) scale(1.05);
+  }
+}
+
+@keyframes sigap-twinkle {
+  0%, 100% {
+    opacity: 0.45;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes sigap-cta-ring {
+  0%, 100% {
+    opacity: 0.25;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.55;
+    transform: scale(1.04);
+  }
+}
+
+@keyframes sigap-navy-to-mint {
+  0% {
+    color: #173D69;
+  }
+  55% {
+    color: #2D9B86;
+  }
+  100% {
+    color: #55C6B0;
+  }
+}
+
+.animate-sigap-float-slow {
+  animation: sigap-float-slow 6.5s ease-in-out infinite;
+}
+
+.animate-sigap-float-alt {
+  animation: sigap-float-alt 8s ease-in-out infinite;
+}
+
+.animate-sigap-twinkle {
+  animation: sigap-twinkle 4.2s ease-in-out infinite;
+}
+
+.animate-sigap-cta-ring {
+  animation: sigap-cta-ring 3.2s ease-in-out infinite;
+}
+
+.animate-sigap-accent-word {
+  animation: sigap-navy-to-mint 1.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
